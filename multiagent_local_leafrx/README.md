@@ -2,18 +2,21 @@
 
 Self-contained snapshot of the **leafrx** collaboration between a vision-capable
 orchestrator model and a text-only partner model ("Bob", Qwen3.8-27B-NVFP4 served
-over the MSSI vLLM gateway). Produced 2026-12-10: 5 images / 7 specimens diagnosed,
-every verdict backed by an evidence chain (observation record → partner transcript
-→ report).
+over the MSSI vLLM gateway). Produced 2026-12-10 in two batches: batch 1 — 5 studio
+PNG images / 7 specimens; batch 2 — 4 flatbed-scanner TIF captures / 4 specimens
+(scanner captures bar backlight/exudate checks — confidence ceilings and a
+backing-sheet recommendation are documented in `leafrx/results/SUMMARY_batch2.md`).
+Every verdict is backed by an evidence chain (observation record → partner
+transcript → report).
 
 ## Layout
 
 | Path | Contents |
 |---|---|
 | `leafrx/kb/` | Source knowledge base: `skill.docx` (+ extracted `skill.md`), the two UMN reference PDFs (+ Ghostscript-extracted `guide_all.txt`, `ccm-*.txt`), and `digest.md` — the ~2.7k-token contract injected into every partner request |
-| `leafrx/cases/` | The 5 input images + verbatim orchestrator feature records (`*_features.md`) — the partner's ONLY view of the specimens |
+| `leafrx/cases/` | The input images (5 studio PNGs + 4 flatbed TIFs) + verbatim orchestrator feature records (`*_features.md`) — the partner's ONLY view of the specimens |
 | `leafrx/rounds/` | Unedited partner transcripts (`*_bob.md`), one per case |
-| `leafrx/results/` | Per-case diagnostic reports (SPECIMEN TRACE + 9-column tables) and `SUMMARY.md` (master table incl. confidence overrides and preserved divergences) |
+| `leafrx/results/` | Per-case diagnostic reports (SPECIMEN TRACE + 9-column tables), `SUMMARY.md` (batch 1) and `SUMMARY_batch2.md` (scanner batch incl. capture-mode finding + lab queue) — each with the master table, overrides and preserved divergences |
 | `leafrx/skills/` | `tandem-pair-skill.md` (generic dual-model protocol) + `bob-pair-diagnosis-skill.md` (this domain's instance) |
 | `leafrx/tools/` | `bob_vision_probe.py` (capability sensing) + `case_round.py` (per-case dispatch driver) |
 | `stress/lib/` | Vendored minimal copy of the shared mTLS client library that `case_round.py` imports as `ROOT/../stress/lib` — the tooling runs out of the box from this folder |
