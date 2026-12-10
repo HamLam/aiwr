@@ -1,0 +1,25 @@
+                               Table 2.  Properties  of pesticides  used in, or associated  with, wild  rice production. 
+                               Trade                     Common                         Soil Sorption1                       Solubility2                      Half-life3 
+                               name                      name                           Index  (KOC)                         (PP~) (days) 
+                                                                                                                             -  - 
+                               2,4-D                    2,4-D  amine                              20                       796,000                                10 
+                               MCPA                      MCPA  amine                              20                          86,000                              25 
+                               Malathion              Malathion                               1800                                  130                              1 
+                               Tilt                     Propiconazole                           650                                 110                         110 
+                               Mancozeb                 Mancozeb                              2000                                      6                         70 
+                               ' Soil sorption index  (KOC)  = an index  of the  degree of  adsorption  at  PH 7.0 of  a 
+                               compound  to soil normalized for  carbon content;                                         the higher  the KOC value,  the stronger 
+                               the compound  is adsorbed  to the soil. 
+                               * Solubility  = in water at  PH 7.0;  The  properties  of some  pesticides vary with pH. 
+                                  Half-life      = the time required  for  one-half  of the pesticide  to decompose  to products other 
+                               than the original pesticide  at 67"  F. 
+                                                      Practices for Pesticide Application                                                and Handling. 
+                                           Wear proper protection  equipment when                                      handling pesticides. 
+                                            Read and  follow  all label directions. 
+                                            Comply  with all federal  and state laws regulating                                       pesticides. 
+                                            Keep material safety  data sheets  accessible. 
+                                            Become  a certified  applicator 
+                                           Calibrate application                  equipment properly 
+                                           Protect water resources                       from contamination                   when  mixing and loading pesticides 
+                                           and when  rinsing  equipment                          and  pesticide  containers. 
+                                           Provide secure,  safe storage for                            pesticide containers. 
