@@ -5,6 +5,7 @@ These files are needed when transferring a Google Gem to a skill:
 | File | Role in the transfer |
 |---|---|
 | `skill.docx` | The skill file — the converted Gem instruction set |
+| `validation_examples.txt` | Part of the skill instruction set — the Gem's image validation rules, incl. the exact actions and error strings for invalid input |
 | `Pictorial_Guide.pdf` | Knowledge file (reference material the skill relies on) |
 | `WildRice_diseases_CCM_v2_compressed.pdf` | Knowledge file (reference material the skill relies on) |
 
